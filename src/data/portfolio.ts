@@ -55,7 +55,7 @@ export const PORTFOLIO = {
   monogram: "KJ",
   domain: "kaviyarasanj.com",
   siteUrl: "https://kaviyarasanj.com",
-  email: "hello@kaviyarasanj.com",
+  email: "kavi@kaviyarasanj.com",
   directEmail: "j.kaviyarasancse@gmail.com",
   location: "Bengaluru, India · IST",
   photoUrl: "/profile.jpg",

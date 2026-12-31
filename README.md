@@ -49,27 +49,27 @@ npm run start
 
 ---
 
-## Setting Up Domain Email (`hello@kaviyarasanj.com`) for Free
+## Setting Up Domain Email (`kavi@kaviyarasanj.com`) for Free
 
 ### 1. Receive Emails (Cloudflare Email Routing → Gmail)
 1. In Cloudflare, select `kaviyarasanj.com` → **Email → Email Routing**.
 2. Click **Enable Email Routing** and let Cloudflare automatically add the required **MX** and **TXT (SPF)** records.
 3. Add your personal Gmail as a **Destination address** and verify it via the email Cloudflare sends you.
 4. Create a **Routing rule**:
-   - Custom address: `hello@kaviyarasanj.com` (or enable Catch-all)
+   - Custom address: `kavi@kaviyarasanj.com` (or enable Catch-all)
    - Action: **Send to an email** → your personal Gmail address.
 
-### 2. Send & Reply as `hello@kaviyarasanj.com` from Gmail (Resend Free SMTP)
+### 2. Send & Reply as `kavi@kaviyarasanj.com` from Gmail (Resend Free SMTP)
 1. Sign up free at [resend.com](https://resend.com) and add `kaviyarasanj.com` under **Domains**.
 2. Add the DNS records Resend gives you in **Cloudflare → DNS** (DKIM `resend._domainkey`, SPF/MX for sending subdomain, and `_dmarc` TXT record `v=DMARC1; p=none;`). Wait until Resend shows **Verified**.
 3. Create an **API Key** (sending access) in Resend and copy the key (`re_...`).
 4. In **Gmail → Settings → See all settings → Accounts and Import → Send mail as → Add another email address**:
-   - Email address: `hello@kaviyarasanj.com`
+   - Email address: `kavi@kaviyarasanj.com`
    - SMTP Server: `smtp.resend.com`
    - Port: `465` (SSL) or `587` (TLS)
    - Username: `resend`
    - Password: your Resend API key (`re_...`)
-5. Gmail sends a verification code to `hello@kaviyarasanj.com` — Cloudflare forwards it right into your Gmail inbox. Enter the code and you're done!
+5. Gmail sends a verification code to `kavi@kaviyarasanj.com` — Cloudflare forwards it right into your Gmail inbox. Enter the code and you're done!
 
 > Note: Keep your existing SPF/DKIM records strictly matching what Cloudflare and Resend show in their dashboards so your emails pass SPF, DKIM, and DMARC checks and land in the inbox instead of spam.
 # my-portfolio
