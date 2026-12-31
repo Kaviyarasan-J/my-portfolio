@@ -59,11 +59,11 @@ export default function OpenGraphImage() {
               fontSize: 32,
               lineHeight: 1.35,
               color: "#4a4742",
-              maxWidth: 880,
+              maxWidth: 900,
               fontFamily: "sans-serif",
             }}
           >
-            Building thoughtful software & enduring digital products.
+            Software Systems Engineer 2 at HP Inc · AI pipelines, full-stack systems &amp; cloud architecture.
           </div>
         </div>
 

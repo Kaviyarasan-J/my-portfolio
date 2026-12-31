@@ -177,9 +177,14 @@ export function ProjectIndex({ projects }: ProjectIndexProps) {
                     rel="noreferrer"
                     className="inline-flex items-center gap-1.5 rounded-full border border-border px-5 py-2.5 text-sm text-ink transition-colors hover:border-border-strong hover:bg-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
                   >
-                    <span>Source code</span>
+                    <span>GitHub profile</span>
                     <ArrowUpRight className="h-3.5 w-3.5" strokeWidth={1.7} />
                   </a>
+                )}
+                {!selected.liveUrl && !selected.repoUrl && selected.note && (
+                  <p className="font-mono text-xs leading-relaxed text-muted">
+                    {selected.note}
+                  </p>
                 )}
               </div>
             </motion.div>

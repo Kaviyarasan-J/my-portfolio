@@ -10,7 +10,7 @@ const NAV_LINKS = [
   { label: "Work", href: "#work" },
   { label: "About", href: "#about" },
   { label: "Experience", href: "#experience" },
-  { label: "Writing", href: "#writing" },
+  { label: "Education", href: "#education" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -47,7 +47,7 @@ export function Navbar() {
           href="#top"
           className="font-serif text-lg tracking-tight text-ink transition-opacity hover:opacity-75 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-4 focus-visible:ring-offset-bg"
         >
-          {PORTFOLIO.name}
+          {PORTFOLIO.shortName}
           <span className="text-accent">.</span>
         </a>
 
